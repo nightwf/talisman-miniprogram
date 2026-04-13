@@ -1,0 +1,25 @@
+<view class="container">
+  <view class="header">
+    <text class="header-title">写下你的符文</text>
+    <text class="header-sub">心诚则灵，随心而画</text>
+  </view>
+
+  <view class="paper-wrap" style="width:{{cssW}}px;height:{{cssH}}px;">
+    <canvas
+      type="2d"
+      id="paper-canvas"
+      style="width:{{cssW}}px;height:{{cssH}}px;"
+      bindtouchstart="onTouchStart"
+      bindtouchmove="onTouchMove"
+      bindtouchend="onTouchEnd"
+      catchtouchmove="onTouchMove"
+    ></canvas>
+  </view>
+
+  <view class="tools">
+    <view class="btn-ghost" bindtap="onClear">重 写</view>
+    <view class="btn-primary done-btn" bindtap="onDone">完 成 →</view>
+  </view>
+
+  <text class="tip">在符纸上书写，完成后点击「完成」</text>
+</view>

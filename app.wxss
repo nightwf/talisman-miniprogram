@@ -1,0 +1,53 @@
+page {
+  background-color: #0d0500;
+  color: #f0d080;
+  font-family: 'STSong', 'FangSong', serif;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.divider {
+  width: 280rpx;
+  height: 1px;
+  margin: 20rpx auto;
+  background: linear-gradient(to right, transparent, #c9a227, transparent);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #8b1500, #cc2200);
+  color: #f0d080;
+  border: 1rpx solid #ff4400;
+  border-radius: 12rpx;
+  padding: 26rpx 44rpx;
+  font-size: 32rpx;
+  font-family: inherit;
+  letter-spacing: 6rpx;
+  text-align: center;
+  display: block;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #9a7040;
+  border: 1rpx solid #5a3a10;
+  border-radius: 12rpx;
+  padding: 24rpx 36rpx;
+  font-size: 30rpx;
+  font-family: inherit;
+  letter-spacing: 4rpx;
+  text-align: center;
+  display: block;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #6a4020;
+  border: 1rpx solid #3a2010;
+  border-radius: 12rpx;
+  padding: 22rpx 36rpx;
+  font-size: 30rpx;
+  font-family: inherit;
+  letter-spacing: 4rpx;
+  text-align: center;
+  display: block;
+}

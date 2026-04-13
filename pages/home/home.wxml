@@ -1,0 +1,9 @@
+<view class="container">
+  <view class="deco">☰</view>
+  <view class="divider"></view>
+  <text class="title">今日求符</text>
+  <view class="divider"></view>
+  <text class="sub">天机不可泄露\n但符文可以感知</text>
+  <view class="btn-primary start-btn" bindtap="onStart">开始求符</view>
+  <text class="hint">写下心中所想，符自会显灵</text>
+</view>

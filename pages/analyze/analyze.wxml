@@ -1,0 +1,20 @@
+<view class="container">
+
+  <!-- 用户画的符（图片展示） + 扫描线叠加 -->
+  <view class="scan-wrap" style="width:{{previewW}}px;height:{{previewH}}px;">
+    <image class="drawing-img" src="{{drawPath}}" style="width:{{previewW}}px;height:{{previewH}}px;" mode="aspectFill"/>
+    <canvas type="2d" id="scan-canvas" class="scan-canvas" style="width:{{previewW}}px;height:{{previewH}}px;"></canvas>
+  </view>
+
+  <!-- 分析中文字 -->
+  <view class="msgs-wrap" wx:if="{{!revealed}}">
+    <text class="analyze-msg">{{currentMsg}}</text>
+  </view>
+
+  <!-- 揭晓结果 -->
+  <view class="result-wrap" wx:if="{{revealed}}">
+    <text class="result-name">{{talismanName}}</text>
+    <text class="result-scene">{{talismanScene}}</text>
+  </view>
+
+</view>

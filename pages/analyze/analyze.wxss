@@ -1,0 +1,72 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #000;
+  gap: 60rpx;
+  padding: 0 40rpx;
+}
+
+.scan-wrap {
+  position: relative;
+  border-radius: 12rpx;
+  overflow: hidden;
+  box-shadow: 0 0 80rpx rgba(100, 200, 255, 0.15);
+}
+
+.drawing-img {
+  display: block;
+  border-radius: 12rpx;
+}
+
+.scan-canvas {
+  position: absolute;
+  top: 0; left: 0;
+  pointer-events: none;
+}
+
+.msgs-wrap {
+  min-height: 80rpx;
+  text-align: center;
+}
+
+.analyze-msg {
+  font-size: 32rpx;
+  color: #66aacc;
+  letter-spacing: 8rpx;
+  animation: fadein 0.4s ease;
+}
+
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(8rpx); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.result-wrap {
+  text-align: center;
+  animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.7); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.result-name {
+  display: block;
+  font-size: 72rpx;
+  letter-spacing: 16rpx;
+  color: #f0d080;
+  text-shadow: 0 0 40rpx rgba(200, 162, 39, 0.7);
+  margin-bottom: 20rpx;
+}
+
+.result-scene {
+  display: block;
+  font-size: 30rpx;
+  color: #c9a227;
+  letter-spacing: 6rpx;
+  line-height: 1.8;
+}

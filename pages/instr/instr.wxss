@@ -1,0 +1,80 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 30%, #1a0800 0%, #0d0500 70%);
+  padding: 40rpx 40rpx 80rpx;
+  gap: 28rpx;
+}
+
+.talisman-preview {
+  width: 200rpx;
+  height: 330rpx;
+  border-radius: 12rpx;
+  border: 4rpx solid #c9a227;
+  box-shadow: 0 0 48rpx rgba(200, 162, 39, 0.3);
+  flex-shrink: 0;
+}
+
+.badge {
+  background: rgba(200, 162, 39, 0.1);
+  border: 1rpx solid #7a5010;
+  border-radius: 40rpx;
+  padding: 12rpx 36rpx;
+  font-size: 26rpx;
+  color: #c9a227;
+  letter-spacing: 6rpx;
+  text-align: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 620rpx;
+  background: rgba(20, 8, 0, 0.92);
+  border: 1rpx solid #5a3a10;
+  border-radius: 16rpx;
+  padding: 40rpx;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.card-title {
+  display: block;
+  font-size: 32rpx;
+  color: #c9a227;
+  letter-spacing: 14rpx;
+}
+
+.card-desc {
+  display: block;
+  font-size: 28rpx;
+  color: #9a7040;
+  line-height: 1.8;
+}
+
+.mantra-box {
+  background: rgba(200, 162, 39, 0.06);
+  border: 1rpx solid #5a3a10;
+  border-radius: 10rpx;
+  padding: 24rpx;
+}
+
+.mantra-text {
+  font-size: 36rpx;
+  color: #f0d080;
+  letter-spacing: 6rpx;
+  line-height: 1.7;
+}
+
+.card-note {
+  display: block;
+  font-size: 24rpx;
+  color: #9a7040;
+  line-height: 2.2;
+  white-space: pre-line;
+}
+
+.start-btn { margin-top: 8rpx; }

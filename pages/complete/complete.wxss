@@ -1,0 +1,87 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 40%, #200a00 0%, #0d0500 80%);
+  padding: 0 48rpx 80rpx;
+  gap: 32rpx;
+  position: relative;
+}
+
+.fx-canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.glow {
+  font-size: 112rpx;
+  text-align: center;
+  animation: glowPulse 2.2s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0%, 100% { text-shadow: 0 0 36rpx rgba(255,200,0,0.4); transform: scale(1); }
+  50%       { text-shadow: 0 0 80rpx rgba(255,200,0,0.9); transform: scale(1.06); }
+}
+
+.title {
+  display: block;
+  font-size: 56rpx;
+  letter-spacing: 20rpx;
+  text-align: center;
+  color: #f0d080;
+}
+
+.card {
+  width: 100%;
+  max-width: 580rpx;
+  background: rgba(200, 162, 39, 0.07);
+  border: 1rpx solid #5a3a10;
+  border-radius: 16rpx;
+  padding: 44rpx 52rpx;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.headline {
+  display: block;
+  font-size: 44rpx;
+  color: #ffcc44;
+  letter-spacing: 6rpx;
+  line-height: 1.7;
+}
+
+.body-text {
+  display: block;
+  font-size: 28rpx;
+  color: #c9a227;
+  line-height: 2;
+  white-space: pre-line;
+}
+
+.note {
+  display: block;
+  font-size: 24rpx;
+  color: #9a7040;
+  letter-spacing: 6rpx;
+  text-align: center;
+}
+
+.btns {
+  display: flex;
+  gap: 24rpx;
+  align-items: center;
+}
+
+.share-btn {
+  width: auto;
+  margin-top: 0;
+  padding: 26rpx 48rpx;
+}

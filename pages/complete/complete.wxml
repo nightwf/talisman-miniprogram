@@ -1,0 +1,18 @@
+<view class="container">
+  <canvas type="2d" id="fx-canvas" class="fx-canvas"></canvas>
+
+  <text class="glow">✨</text>
+  <text class="title">仪 式 完 成</text>
+
+  <view class="card">
+    <text class="headline">{{headline}}</text>
+    <text class="body-text">{{body}}</text>
+  </view>
+
+  <text class="note">今天是你的幸运日，好好享受吧</text>
+
+  <view class="btns">
+    <view class="btn-secondary" bindtap="onRestart">再求一符</view>
+    <view class="btn-primary share-btn" bindtap="onShare">分享好运</view>
+  </view>
+</view>

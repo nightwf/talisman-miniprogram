@@ -1,0 +1,19 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/draw/draw",
+    "pages/analyze/analyze",
+    "pages/instr/instr",
+    "pages/burn/burn",
+    "pages/complete/complete"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#0d0500",
+    "navigationBarTitleText": "道家符咒祈福",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#0d0500",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

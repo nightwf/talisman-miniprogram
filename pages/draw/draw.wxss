@@ -1,0 +1,56 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 50% 30%, #1a0800 0%, #0d0500 70%);
+  padding: 0 40rpx 60rpx;
+}
+
+.header {
+  text-align: center;
+  padding: 40rpx 0 24rpx;
+  width: 100%;
+}
+.header-title {
+  display: block;
+  font-size: 40rpx;
+  letter-spacing: 12rpx;
+  color: #c9a227;
+}
+.header-sub {
+  display: block;
+  font-size: 26rpx;
+  color: #9a7040;
+  margin-top: 12rpx;
+  letter-spacing: 6rpx;
+}
+
+.paper-wrap {
+  border-radius: 12rpx;
+  overflow: hidden;
+  box-shadow: 0 0 64rpx rgba(200, 162, 39, 0.22), 0 8rpx 40rpx rgba(0, 0, 0, 0.6);
+  flex-shrink: 0;
+}
+
+.paper-wrap canvas {
+  display: block;
+}
+
+.tools {
+  display: flex;
+  gap: 24rpx;
+  margin: 32rpx 0 16rpx;
+  width: 100%;
+  max-width: 560rpx;
+}
+.tools > view { flex: 1; }
+
+.done-btn { margin-top: 0 !important; }
+
+.tip {
+  font-size: 24rpx;
+  color: #6a4020;
+  letter-spacing: 4rpx;
+  text-align: center;
+}

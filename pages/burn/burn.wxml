@@ -1,0 +1,28 @@
+<view class="container">
+
+  <!-- 进度条 -->
+  <view class="progress-wrap">
+    <view class="progress-track">
+      <view class="progress-fill" style="width:{{progress}}%"></view>
+    </view>
+    <text class="progress-label">{{progressLabel}}</text>
+  </view>
+
+  <!-- 燃烧画布 -->
+  <view class="burn-wrap" style="width:{{burnW}}px;height:{{burnH}}px;">
+    <canvas type="2d" id="burn-canvas" style="width:{{burnW}}px;height:{{burnH}}px;"></canvas>
+    <view class="mic-area">
+      <text class="mic-lbl {{isSpeaking ? 'on' : ''}}">{{micLabel}}</text>
+    </view>
+    <view class="mantra-ghost"><text>{{mantra}}</text></view>
+    <!-- 降级按钮：无麦克风时显示 -->
+    <view class="hold-btn {{showHoldBtn ? 'show' : ''}}"
+      bindtouchstart="onHoldStart"
+      bindtouchend="onHoldEnd"
+      catchtouchstart="onHoldStart">
+      <text class="hold-fire">🔥</text>
+      <text class="hold-text">按住\n念咒</text>
+    </view>
+  </view>
+
+</view>

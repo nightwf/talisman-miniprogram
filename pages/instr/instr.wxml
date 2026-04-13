@@ -1,0 +1,17 @@
+<view class="container">
+
+  <image class="talisman-preview" src="{{drawPath}}" mode="aspectFit"/>
+
+  <view class="badge">✦ 系统为你匹配到：{{name}} ✦</view>
+
+  <view class="card">
+    <text class="card-title">【 使 用 说 明 】</text>
+    <text class="card-desc">对准手机麦克风，持续大声念：</text>
+    <view class="mantra-box">
+      <text class="mantra-text">{{mantra}}</text>
+    </view>
+    <text class="card-note">持续念诵直到符咒完全燃尽\n停止说话则燃烧暂停\n符咒燃尽，方可显灵</text>
+    <view class="btn-primary start-btn" bindtap="onStartBurn">开始念咒，燃烧此符 🔥</view>
+  </view>
+
+</view>
